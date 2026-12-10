@@ -1,6 +1,7 @@
 # Projeto
 
-esse projeto consiste em um software de controle financeiro desenvolvido em MAUI, onde o usuário poderá  realizar as 4 operações principais (CRUD), sendo essas: listar, cadastrar, atualizar ou remover suas despesas e receitas.
+CashSaver é projeto em .NET MAUI com a finaalidade de aprendizagem. Consiste em um software de controle financeiro onde o usuário poderá realizar as 4 operações principais (CRUD), sendo essas: cadastrar, vizualizar, atualizar e remover despesas ou receitas.
+A aplicação demonstra receitas na cor verde, despezas na cor vermelha, e na barra superior uma caixa com os valores totais e a diferença entre ganhos e gastos.
 
 # Tecnologias
 
